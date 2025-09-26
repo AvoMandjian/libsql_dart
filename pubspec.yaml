@@ -1,9 +1,6 @@
 name: libsql_dart
 description: "LibSQL Dart client library to interact with LibSQL/Turso database instance."
 version: 0.8.0
-homepage:
-repository: https://github.com/dikatok/libsql_dart
-issue_tracker: https://github.com/dikatok/libsql_dart/issues
 
 environment:
   sdk: ">=3.4.4 <4.0.0"
@@ -12,20 +9,20 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  flutter_rust_bridge: 2.10.0
-  freezed_annotation: ^2.4.4
-  plugin_platform_interface: ^2.0.2
+  flutter_rust_bridge: 2.11.1
+  freezed_annotation: ^3.1.0
+  plugin_platform_interface: ^2.1.8
 
 dev_dependencies:
-  ffi: ^2.1.0
-  ffigen: ^11.0.0
+  ffi: ^2.1.4
+  ffigen: ^19.1.0
   flutter_test:
     sdk: flutter
-  flutter_lints: ^3.0.0
+  flutter_lints: ^6.0.0
   integration_test:
     sdk: flutter
-  freezed: ^2.5.7
-  build_runner: ^2.4.12
+  freezed: ^3.2.3
+  build_runner: ^2.8.0
 
 flutter:
   plugin:
